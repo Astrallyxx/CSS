@@ -1,0 +1,704 @@
+/*
+##########################################################################
+This is a custom CSS by Astrallyx(#268219/#267732)
+Players may not edit, alter, reupload or distribute without my direct permission.
+This CSS was created for personal use
+##########################################################################
+*/
+
+
+
+/* ########## TEXT & FONT ########## */
+
+@import url('https://fonts.googleapis.com/css?family=DynaPuff');
+@import url('https://fonts.googleapis.com/css?family=Klee One');
+@import url('https://fonts.googleapis.com/css?family=Sour Gummy');
+
+
+a:link, a:visited, a:active, input {
+color: #132c35;
+}
+
+
+.bottomlinks li a:hover, .bottomlinks li a, element.style, .sidebar, .breadcrumb>.active, .chat_light, .chat_dark, .alert-danger, .alert-success {
+color: #132c35;
+}
+
+
+.welcomeback, .topbar a:link, .topbar a:visited, .topbar a:active {
+color: #fff;
+}
+
+
+h1 {
+font-family: 'DynaPuff';
+text-align: center;
+font-size: 37px;
+color: #314a53;
+}
+
+
+h1 small, h2, .sidebar h3, h4, h5, h6, .item-footer a, .item-header a, .table .top a:visited, .table th a:visited {
+color: #fff;
+}
+
+
+h2, h3, .sidebar h3, h4, h5 {
+font-family: 'DynaPuff';
+font-size: 20px;
+color: #314a53;
+}
+
+
+.text-muted, .comment, .featured-lion a:link, .featured-lion a:active, .featured-lion a:visited, .table .top a:link, .table .top a:active, .table .top a:visited, .table th a:link, .table th a:active, .table th a:visited {
+color: #132c35;
+}
+
+
+.h3 {
+color: #132c35;
+font-weight: bold;
+}
+
+
+strong {
+font-family: 'Sour Gummy';
+font-size: 16px;
+}
+
+
+.highlight-user-messages .s-chat-message[data-mid="268219"], .highlight-user-messages .s-chat-message[data-mid="267732"] {
+background: #ffffff80;
+}
+
+
+/* ########## BODY ########## */
+
+
+.col-md-3, .col-md-9 {
+background: none;
+border: none;
+}
+
+
+body {
+background: url("https://i.postimg.cc/rwwwsk6z/Fushi-CSS.png");
+background-repeat: no-repeat;
+background-size: cover;
+background-attachment: fixed;
+font-family: 'Klee One';
+color: #212a2d;
+font-weight: bold;
+font-size: 15px
+}
+
+
+.main {
+background: #b9c2c49c;
+border: 3px solid #fff;
+border-radius: 25px;
+}
+
+
+/* ########## TOPBAR & NAVIGATION ########## */
+
+
+.topbar {
+background: #b9c2c49c;
+border: 2px solid #fff;
+border-top: none;
+border-bottom-left-radius: 10px;
+border-bottom-right-radius: 10px;
+}
+
+
+.navbar, .navbar-default {
+background: #ffffff80;
+border-top-left-radius: 20px;
+border-top-right-radius: 20px;
+text-shadow: none;
+}
+
+
+.navbar-nav li a:hover {
+background: #ffffff8a !important;
+border-radius: 25px;
+}
+
+
+.breadcrumb {
+background: #ffffff80;
+border-radius: 25px;
+}
+
+
+.col-md-3 .panel {
+background: #ffffff80;
+border: 2px solid #fff;
+border-radius: 25px
+}
+
+
+.select-control, a.button, button.button, input[type="button"], input[type="submit"], input[type="reset"] {
+background: #ffffff80;
+border: none;
+border-radius: 25px;
+color: #212a2d;
+text-shadow: none;
+}
+
+
+.select-control:hover, button.button:hover, input[type="button"]:hover, input[type="submit"]:hover, input[type="reset"]:hover {
+background: #ffffffc2;
+border: none;
+border-radius: 25px;
+color: #212a2d;
+text-shadow: none;
+}
+
+
+select {
+max-width: 350px;
+border: 1px solid #fff;
+border-radius: 10px;
+}
+
+
+#commentBox {
+background: #ffffff80;
+border: 2px solid #fff;
+border-radius: 25px;
+margin-top: 10px;
+}
+
+
+#comment {
+background: #fff;
+border: none;
+border-radius: 20px;
+text-align: center;
+}
+
+
+.select-control.bad, a.button.bad, button.button.bad, input[type="button"].bad, input[type="submit"].bad, input[type="reset"].bad {
+background: #d26c6c;
+border: 2px solid #6c3636;
+border-radius: 25px;
+margin-top: 5px;
+margin-right: 10px;
+text-align: center;
+}
+
+
+.select-control.bad:hover, button.button.bad:hover, input[type="button"].bad:hover, input[type="submit"].bad:hover, input[type="reset"].bad:hover {
+background: #e38e8e;
+border: 2px solid #996969;
+border-radius: 25px;
+margin-top: 5px;
+margin-right: 10px;
+text-align: center;
+}
+
+
+/* ########## KING & TABLES ########## */
+
+
+div#lion_image {
+transform: scaleX(-1);
+border: 3px solid #fff;
+border-radius: 25px;
+overflow: hidden;
+}
+
+
+table#player img {
+border: 0px solid #fff;
+border-radius: 25px;
+overflow: hidden;
+}
+
+
+.table {
+background: #ffffff80;
+border: none;
+border-radius: 25px;
+}
+
+
+.table .top {
+background: #5e6c73;
+border-top-left-radius: 25px;
+border-top-right-radius: 25px;
+}
+
+
+.table .bottom {
+background: #5e6c73;
+border-bottom-left-radius: 25px;
+border-bottom-right-radius: 25px;
+}
+
+
+.inner-table .left {
+background: #ffffff80;
+border-top-left-radius: 25px;
+border-bottom-left-radius: 25px;
+}
+
+
+.table .left {
+background: #ffffff80;
+}
+
+
+.inner-table .right {
+background: #ffffff80;
+border-top-right-radius: 25px;
+border-bottom-right-radius: 25px;
+}
+
+
+.table th {
+background: #5e6c73;
+border-top-left-radius: 20px;
+border-top-right-radius: 20px;
+}
+
+
+div#editdetailspanel .table, div#accountoptionspanel .table, div#changepasswordpanel .table {
+border-radius: 0px;
+border-bottom-left-radius: 25px;
+border-bottom-right-radius: 25px;
+}
+
+
+div .left {
+background: #ffffff80;
+border: none;
+border-radius: 25px;
+}
+
+
+div .left img {
+border-radius: 25px;
+}
+
+
+div .feature {
+background: #ffffff80;
+border: none;
+border-radius: 25px;
+}
+
+
+.item {
+border: none;
+border-radius: 25px;
+}
+
+
+.item-header {
+background: #5e6c73;
+color: #fff;
+border-top-left-radius: 25px;
+border-top-right-radius: 25px;
+}
+
+
+.item-footer {
+background: #5e6c73;
+border-bottom-left-radius: 10px;
+border-bottom-right-radius: 10px;
+color: #fff;
+}
+
+
+.sub_menu {
+background: #5e6c73;
+border-radius: 25px;
+}
+
+
+.sub_menu_item_selected {
+background: #ffffff80;
+color: #fff;
+border-radius: 25px;
+}
+
+
+.slider.round {
+background: #cc9494;
+}
+
+
+input:checked + .slider {
+background: #82b38b;
+}
+
+
+.member-offline {
+background: #cc9494;
+}
+
+
+.member-online {
+background: #82b38b;
+}
+
+
+.bg-info-100 {
+background: #ffffff80 !important;
+}
+
+
+.sub_sub_menu {
+background: #ffffff80;
+border-radius: 25px;
+}
+
+
+.unread-msg {
+background: #5e6c73bd;
+}
+
+
+.badge {
+background: #5e6c73;
+color: #fff;
+}
+
+
+.actionBar {
+background: #5e6c73;
+border-radius: 25px;
+}
+
+
+/* ########## PROGRESS BARS ########## */
+
+
+.progress-bar-warning {
+background: #73838a !important;
+}
+
+
+.progress-bar-danger {
+background: #8da1aa !important;
+}
+
+
+.progress-bar-success {
+background: #73838a !important;
+}
+
+
+.progress-bar {
+background: #8da1aa;
+}
+
+
+.progress {
+background-color: #ffffffb8;
+border-radius: 25px;
+}
+
+
+/* ########## MESSAGES & NOTIFS ########## */
+
+
+.alert, .alert-info {
+background: #ffffff80;
+border: 2px solid #fff;
+border-radius: 25px;
+color: #3f4b4f;
+}
+
+
+.alert-success {
+background:#82b38b;
+border-radius: 25px;
+border: none;
+color: #212a2d;
+}
+
+
+.alert-danger {
+background:#cc9494;
+border-radius: 25px;
+border: none;
+color: #212a2d;
+}
+
+
+/* ########## CAVES & MOUNDS ########## */
+
+
+.featured-lion {
+background: #ffffff80;
+color: #212a2d;
+border-bottom-left-radius: 25px;
+border-bottom-right-radius: 25px;
+}
+
+
+table#pride.table {
+background: #ffffff80;
+}
+
+
+.table .right_odd, .table .right_cub {
+background: none;
+}
+
+
+.cave-grid, .mound-grid {
+background: #ffffff80;
+border: none;
+border-radius: 25px;
+max-width: 260px;
+overflow: hidden;
+}
+
+
+.cave-grid img {
+width: 100%;
+}
+
+
+/* ########## CREDITS & MOBILE ########## */
+
+
+.breadcrumb::after {
+content: "CSS By Astrallyx #268219";
+color: #46565b;
+position: absolute;
+right: 13%;
+}
+
+
+@media only screen and (max-width: 767px) {
+.container.main .hidden-xs {
+display: block !important;
+}
+
+/* ########## SCROLLBOXES ########## */
+
+
+.Box1 {
+background-color: #ffffff80;
+border: 3px solid #fff;
+border-radius: 10px;
+width: 45%;
+height: 180px;
+margin: 20px;
+float: left;
+overflow-y: scroll;
+}
+
+
+.Box2 {
+background-color: #ffffff80;
+border: 3px solid #fff;
+border-radius: 10px;
+width: 45%;
+height: 180px;
+margin: 20px;
+float: right;
+overflow-y: scroll;
+position: relative;
+z-index: 102;
+}
+
+
+.Box3 {
+transition: height 0.5s ease-in-out;
+background-color: #ffffff80;
+border: 3px solid #fff;
+border-radius: 10px;
+width: 70%;
+height: 150px;
+overflow-y: scroll;
+}
+
+.Box3-wrapper {
+position: relative;
+width: 100%;
+}
+
+.Box3:hover {
+height: 300px;
+}
+
+
+.Box1::-webkit-scrollbar,
+.Box2::-webkit-scrollbar,
+.Box3::-webkit-scrollbar{
+width: 10px;
+}
+
+
+.Box1::-webkit-scrollbar-track,
+.Box2::-webkit-scrollbar-track,
+.Box3::-webkit-scrollbar-track{
+background: none;
+}
+
+
+.Box1::-webkit-scrollbar-thumb,
+.Box2::-webkit-scrollbar-thumb,
+.Box3::-webkit-scrollbar-thumb{
+background: none;
+}
+
+
+.Box1::-webkit-scrollbar-thumb:hover,
+.Box2::-webkit-scrollbar-thumb:hover,
+.Box3::-webkit-scrollbar-thumb:hover{
+background: none;
+}
+
+
+/* ########## PAGEDOLLS ########## */
+
+
+.Pagedolls {
+position: absolute;
+top: 0;
+left: 0;
+}
+
+
+.Pagedoll1 {
+position: fixed;
+display: block;
+height:580px;
+left: 5px;
+top: 10px;
+z-index: 100;
+pointer-events: none;
+}
+
+
+.Pagedoll2 {
+position: fixed;
+transform: scalex(-1);
+display: block;
+height:350px;
+right: 0px;
+bottom: 10px;
+z-index: 100;
+pointer-events: none;
+}
+
+.Pagedoll3 {
+position: absolute;
+left: -20px;
+bottom: -70px;
+z-index: 100;
+pointer-events: none;
+
+opacity: 0;
+transform: translateX(0px);
+transition: opacity 0.3s ease 0.1s;
+}
+
+.Pagedoll3 img {
+height: 500px;
+display: block;
+}
+
+.Box3:hover + .Pagedoll3 {
+opacity: 1;
+transform: translateX(0);
+transition:
+opacity 0.3s ease 0.5s,
+transform 0.3s ease 0.2s;
+}
+
+/* ### Mobile Compat ### */
+
+.Box3 {
+outline: none;
+}
+
+.Box3:focus-within {
+height: 300px;
+}
+
+
+.Box3:focus-within + .Pagedoll3 {
+opacity: 1;
+transform: translateX(0);
+transition:
+opacity 0.3s ease 0.5s,
+transform 0.3s ease 0.2s;
+}
+
+
+@media only screen and (max-width: 768px) {
+
+    body {
+       background-size: cover;
+       background-attachment: scroll;
+    }
+
+    /* MAIN CONTAINER */
+	
+    .main {
+        margin: 10px;
+        padding: 10px;
+        background-size: 768px auto;
+	background-position: center;
+	background-repeat: no-repeat;
+}
+
+/* PAGEDOLLS */
+	
+	.Pagedoll1 {
+        height: 350px !important;
+        left: 5px !important;
+        top: 5px !important;
+    }
+	
+	.Pagedoll2 {
+		height: 250px !important;
+		right: 5px !important;
+		bottom: 5px !important;
+	
+}
+
+	/* Breadcrumb author credit spacing fix */
+    .breadcrumb::after {
+        right: 20%;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .Box1, .Box2 {
+        width: 48% !important;
+        margin: 15px 0 !important;
+    }
+}
+
+a[href="/bugbox"] {
+    position: absolute !important;
+    top: -42px;
+    left: 190px; 
+    z-index: 20; 
+    font-size: 15px;
+    border: none;
+    background: rgba(0, 0, 0, 0);
+    color: #132c35
+}
+
+a[href="/bugbox"]:hover {
+    position: absolute !important;
+    top: -42px;
+    left: 190px; 
+    z-index: 20; 
+    font-size: 15px;
+    background: #0000;
+    border: none;
+    color: #132c35;
+	text-shadow: none
+}
